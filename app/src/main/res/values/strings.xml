@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">practica</string>
+    <string name="welcome_message">Bienvenido a mi aplicación</string>
+    <string name="developer_name">Desarrollado por Diego Casillas Martinez</string>
+    <string name="long_test_text">Este es un texto de prueba diseñado para verificar el correcto funcionamiento de la interfaz gráfica en la aplicación móvil.
+
+La intención de este contenido es comprobar cómo se comporta el diseño cuando el texto es más largo de lo habitual. De esta manera, podemos analizar el ajuste automático, la alineación y la distribución del contenido dentro del contenedor principal.
+
+Además, este texto permite validar que los márgenes, el espaciado y la jerarquía visual están correctamente implementados.
+
+La aplicación desarrollada demuestra la capacidad de organizar componentes de manera estructurada utilizando Jetpack Compose.
+
+También refleja la importancia de mantener una buena experiencia de usuario al presentar información clara y ordenada.</string>
+    <string name="image_description">Imagen ilustrativa</string>
+    <string name="carousel_title">Imagen</string>
+    <string name="list_title">Información</string>
+    <string name="item_prefix">Elemento de la lista #%1$d</string>
+    <string name="lang_es">Español</string>
+    <string name="lang_en">Inglés</string>
+    <string name="lang_fr">Francés</string>
+    <string name="menu_settings">Configuración</string>
+    <string name="menu_help">Ayuda</string>
+    <string name="menu_about">Acerca de</string>
+    <string name="menu_options">Opciones</string>
+    <string name="nav_desc">Menú de navegación</string>
+    <string name="call_desc">Realizar llamada</string>
+    <string name="sms_desc">Enviar mensaje</string>
+
+    <string name="menu_web">Abrir Navegador</string>
+    <string name="menu_map">Ver Mapa</string>
+    <string name="menu_email">Enviar Correo</string>
+    <string name="menu_share">Compartir</string>
+</resources>
